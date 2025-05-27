@@ -14,3 +14,4 @@ En esta práctica se vio como funciona la pantalla OLED, utilizando el puerto I2
 * Python
 
 ### Resultados esperados
+En esta práctica se espera observar los 2 mensajes en la pantalla OLED, los tres nombres de los integrantes del equipo y además, un mensaje introducido por medio del teclado, dado por el usuario, dicho mensaje se mostrará 5 segundos después. Asimismo, se espera una buena programación de la pantalla y buena conexión entre ella y la Raspberry Pi.
